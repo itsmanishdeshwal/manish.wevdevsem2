@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Event Dashboard</title>
+</head>
+<body>
+
+  <h1>Smart Event Dashboard</h1>
+
+  <!-- Main Layout -->
+  <table width="100%" cellpadding="10">
+    <tr>
+      <!-- Add New Event -->
+      <td width="30%" valign="top">
+        <fieldset>
+          <legend><b>Add New Event</b></legend>
+
+          <label>Event Title:</label><br>
+          <input type="text"><br><br>
+
+          <label>Event Date:</label><br>
+          <input type="date"><br><br>
+
+          <label>Category:</label><br>
+          <select>
+            <option>Conference</option>
+            <option>Workshop</option>
+            <option>Meeting</option>
+            <option>Personal</option>
+          </select><br><br>
+
+          <label>Description:</label><br>
+          <textarea rows="4" cols="30"></textarea><br><br>
+
+          <button>Add Event</button>
+        </fieldset>
+      </td>
+
+      <!-- My Events -->
+      <td width="70%" valign="top">
+        <fieldset>
+          <legend><b>My Events</b></legend>
+
+          <button>Clear All Events</button>
+          <button>Add Sample Events</button>
+
+          <br><br>
+          <p>No events yet. Add your first event!</p>
+        </fieldset>
+      </td>
+    </tr>
+  </table>
+
+  <br>
+
+  <!-- DOM Manipulation Demo -->
+  <fieldset>
+    <legend><b>DOM Manipulation Demo</b></legend>
+
+    <p><b>innerText vs innerHTML vs textContent</b></p>
+
+    <p>Original HTML: &lt;strong&gt;Bold Text&lt;/strong&gt; with spaces</p>
+    <p>innerHTML: <strong>Bold Text</strong> with spaces</p>
+    <p>innerText: Bold Text with spaces</p>
+    <p>textContent: Bold Text with spaces</p>
+
+    <p>You pressed: Shift</p>
+  </fieldset>
+
+</body>
+</html>
